@@ -27,5 +27,3 @@ Java 17, Spring Boot, Maven, JPA/Hibernate, MySQL y Postman.
 | DELETE | /api/articulos/{id} |
 | GET | /api/articulos/buscar?nombre=mouse |
 
-## Video
-YouTube: pendiente de agregar el enlace de la grabación.
